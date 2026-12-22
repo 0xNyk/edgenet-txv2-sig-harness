@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "1.0.0",
+  "classification": "DIRECTLY_MEASURED",
+  "capturedAtUtc": "2026-12-22T11:23:39.254Z",
+  "edgenet": {
+    "rpcEndpoint": "https://edgenet.solana.com",
+    "solanaCore": "5.0.0-alpha.2",
+    "featureSet": 1495167912,
+    "blocksScanned": 13,
+    "versionCounts": {
+      "2": 6
+    },
+    "sig0Base58LenDistribution": {
+      "5099": 6
+    },
+    "sig0DecodedByteLenDistribution": {
+      "3734": 6
+    },
+    "primarySample": {
+      "slot": 2118255,
+      "blockTime": 1797938620,
+      "version": 2,
+      "feeLamports": 5000,
+      "computeUnitsConsumed": 12369,
+      "rawTxByteLen": 4126,
+      "rawTxFirst16BytesHex": "820100050c000000f00b395b64ff83eb",
+      "signatures0Base58Len": 5099,
+      "signatures0DecodedByteLen": 3734,
+      "signatures0First8BytesHex": "01fe34df09b75d99",
+      "longSigOffsetInRawTx": 392,
+      "txidShortSig": "sy2FKgduH2Saa8MkT9S55UteDV7uJjZo1iwSWnM1mNBXoGzR1JRuMZxd6miL2C2bMN7vJ6RpmEWLTgF12mJjZ5x",
+      "txidShortSigBase58Len": 87,
+      "txidShortSigDecodedByteLen": 64,
+      "txidExplorerUrl": "https://explorer.solana.com/tx/sy2FKgduH2Saa8MkT9S55UteDV7uJjZo1iwSWnM1mNBXoGzR1JRuMZxd6miL2C2bMN7vJ6RpmEWLTgF12mJjZ5x?cluster=custom&customUrl=https%3A%2F%2Fedgenet.solana.com",
+      "longSigExplorerUrl": "https://explorer.solana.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?cluster=custom&customUrl=https%3A%2F%2Fedgenet.solana.com"
+    },
+    "rpcRoundTripMatrix": {
+      "getBlock_maxVer0": {
+        "code": -32015,
+        "message": "Transaction version (2) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 2"
+      },
+      "getBlock_maxVer2_signatures_firstLen": 87,
+      "getTransaction_longSig_default": {
+        "code": -32602,
+        "message": "Invalid param: WrongSize"
+      },
+      "getTransaction_longSig_maxVer0": {
+        "code": -32602,
+        "message": "Invalid param: WrongSize"
+      },
+      "getTransaction_longSig_maxVer2": {
+        "code": -32602,
+        "message": "Invalid param: WrongSize"
+      },
+      "getSignatureStatuses_longSig_default": {
+        "code": -32602,
+        "message": "Invalid param: WrongSize"
+      },
+      "getSignatureStatuses_longSig_history": {
+        "code": -32602,
+        "message": "Invalid param: WrongSize"
+      },
+      "getTransaction_shortSig_maxVer2": {
+        "ok": true,
+        "slot": 2118255,
+        "version": 2,
+        "returnedSignatures0Len": 5099,
+        "returnedSignatures0EqualsGetBlockFull": true
+      },
+      "getSignatureStatuses_shortSig_history": {
+        "confirmationStatus": "finalized",
+        "confirmations": null,
+        "err": null,
+        "slot": 2118255,
+        "status": {
+          "Ok": null
+        }
+      }
+    }
+  },
+  "rustBreakageMatrix": {
+    "toolchain": "rustc 1.100.1-x86_64-unknown-linux-gnu",
+    "tests": [
+      {
+        "id": "rust_solana_signature_from_str_long",
+        "crate_name": "solana-signature 3.6.0",
+        "target": "signatures[0] (5,099 chars, 3,734 B)",
+        "passed": false,
+        "outcome": "REJECTED",
+        "error": "WrongSize (string decoded to wrong size for signature)"
+      },
+      {
+        "id": "rust_solana_signature_from_str_short_control",
+        "crate_name": "solana-signature 3.6.0",
+        "target": "transactionDetails:signatures txid (87 chars, 64 B)",
+        "passed": true,
+        "outcome": "Parsed 64-byte Signature (len=64)",
+        "error": null
+      },
+      {
+        "id": "rust_bs58_fixed_64_long",
+        "crate_name": "bs58 0.5.1",
+        "target": "bs58::decode(signatures[0]).onto(&mut [0u8; 64])",
+        "passed": false,
+        "outcome": "REJECTED",
+        "error": "BufferTooSmall (buffer provided to decode base58 encoded string into was too small)"
+      },
+      {
+        "id": "rust_bs58_vec_measure_long",
+        "crate_name": "bs58 0.5.1",
+        "target": "bs58::decode(signatures[0]).into_vec()",
+        "passed": true,
+        "outcome": "Decoded 3734 bytes (58.34x larger than 64 B; first byte 0x01)",
+        "error": null
+      },
+      {
+        "id": "rust_bincode_versioned_tx_raw",
+        "crate_name": "solana-transaction 4.3.0 + bincode 1.3.3",
+        "target": "raw TxV2 wire bytes (4126 B, prefix 0x82, slot 2118255)",
+        "passed": false,
+        "outcome": "REJECTED",
+        "error": "io error: unexpected end of file"
+      }
+    ]
+  },
+  "typescriptBreakageMatrix": {
+    "runtime": "v24.24.0",
+    "tests": [
+      {
+        "id": "ts_kit_signature_long",
+        "package": "@solana/kit 8.7.0",
+        "target": "signature(signatures[0]) (5,099 chars)",
+        "passed": false,
+        "outcome": "REJECTED",
+        "error": "Expected base58-encoded signature string of length in the range [64, 88]. Actual length: 5099.",
+        "errorContext": {
+          "__code": 3704003,
+          "actualLength": 5099
+        }
+      },
+      {
+        "id": "ts_kit_assert_is_signature_long",
+        "package": "@solana/kit 8.7.0",
+        "target": "assertIsSignature(signatures[0]) (5,099 chars)",
+        "passed": false,
+        "outcome": "REJECTED",
+        "error": "Expected base58-encoded signature string of length in the range [64, 88]. Actual length: 5099.",
+        "errorContext": {
+          "__code": 3704003,
+          "actualLength": 5099
+        }
+      },
+      {
+        "id": "ts_kit_is_signature_check",
+        "package": "@solana/kit 8.7.0",
+        "target": "isSignature(longSig) vs isSignature(shortSig)",
+        "passed": true,
+        "outcome": "isSignature(longSig)=false, isSignature(shortSig)=true",
+        "error": null
+      },
+      {
+        "id": "ts_kit_signature_short_control",
+        "package": "@solana/kit 8.7.0",
+        "target": "signature(txidShortSig) (87 chars)",
+        "passed": true,
+        "outcome": "Accepted 87-char txid: sy2FKgduH2Saa8Mk...",
+        "error": null
+      },
+      {
+        "id": "ts_kit_base58_encoder_64b_check",
+        "package": "@solana/kit 8.7.0",
+        "target": "getBase58Encoder().encode(signatures[0]) vs 64-byte invariant",
+        "passed": false,
+        "outcome": "REJECTED",
+        "error": "Expected 64-byte signature, got 3734 bytes"
+      },
+      {
+        "id": "ts_kit_transaction_decoder_raw",
+        "package": "@solana/kit 8.7.0",
+        "target": "getTransactionDecoder().decode(raw 0x82 TxV2 bytes, 4,126 B)",
+        "passed": false,
+        "outcome": "REJECTED",
+        "error": "This version of Kit does not support decoding transactions with version 2. The current max supported version is 1.",
+        "errorContext": {
+          "__code": 5663021,
+          "unsupportedVersion": 2
+        }
+      },
+      {
+        "id": "ts_web3js_versioned_tx_deserialize_raw",
+        "package": "@solana/web3.js 1.99.0",
+        "target": "VersionedTransaction.deserialize(raw 0x82 TxV2 bytes, 4,126 B)",
+        "passed": false,
+        "outcome": "REJECTED",
+        "error": "Reached end of buffer unexpectedly"
+      },
+      {
+        "id": "ts_bs58_decode_64b_check",
+        "package": "bs58 6.0.0",
+        "target": "bs58.decode(signatures[0]) 64-byte length assertion",
+        "passed": false,
+        "outcome": "REJECTED",
+        "error": "Decoded byte length 3734 != 64 (overflow by 3670 bytes)"
+      }
+    ]
+  },
+  "leanFormalVerification": {
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "file": "lean/TxV2SignatureBounds.lean",
+    "theoremCount": 22,
+    "sorryCount": 0,
+    "customAxiomCount": 0,
+    "standardAxiomsUsed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "buildStatus": "PASS"
+  }
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "id": "ts_kit_signature_long",
+    "package": "@solana/kit 8.7.0",
+    "target": "signature(signatures[0]) (5,099 chars)",
+    "passed": false,
+    "outcome": "REJECTED",
+    "error": "Expected base58-encoded signature string of length in the range [64, 88]. Actual length: 5099.",
+    "errorContext": {
+      "__code": 3704003,
+      "actualLength": 5099
+    }
+  },
+  {
+    "id": "ts_kit_assert_is_signature_long",
+    "package": "@solana/kit 8.7.0",
+    "target": "assertIsSignature(signatures[0]) (5,099 chars)",
+    "passed": false,
+    "outcome": "REJECTED",
+    "error": "Expected base58-encoded signature string of length in the range [64, 88]. Actual length: 5099.",
+    "errorContext": {
+      "__code": 3704003,
+      "actualLength": 5099
+    }
+  },
+  {
+    "id": "ts_kit_is_signature_check",
+    "package": "@solana/kit 8.7.0",
+    "target": "isSignature(longSig) vs isSignature(shortSig)",
+    "passed": true,
+    "outcome": "isSignature(longSig)=false, isSignature(shortSig)=true",
+    "error": null
+  },
+  {
+    "id": "ts_kit_signature_short_control",
+    "package": "@solana/kit 8.7.0",
+    "target": "signature(txidShortSig) (87 chars)",
+    "passed": true,
+    "outcome": "Accepted 87-char txid: sy2FKgduH2Saa8Mk...",
+    "error": null
+  },
+  {
+    "id": "ts_kit_base58_encoder_64b_check",
+    "package": "@solana/kit 8.7.0",
+    "target": "getBase58Encoder().encode(signatures[0]) vs 64-byte invariant",
+    "passed": false,
+    "outcome": "REJECTED",
+    "error": "Expected 64-byte signature, got 3734 bytes"
+  },
+  {
+    "id": "ts_kit_transaction_decoder_raw",
+    "package": "@solana/kit 8.7.0",
+    "target": "getTransactionDecoder().decode(raw 0x82 TxV2 bytes, 4,126 B)",
+    "passed": false,
+    "outcome": "REJECTED",
+    "error": "This version of Kit does not support decoding transactions with version 2. The current max supported version is 1.",
+    "errorContext": {
+      "__code": 5663021,
+      "unsupportedVersion": 2
+    }
+  },
+  {
+    "id": "ts_web3js_versioned_tx_deserialize_raw",
+    "package": "@solana/web3.js 1.99.0",
+    "target": "VersionedTransaction.deserialize(raw 0x82 TxV2 bytes, 4,126 B)",
+    "passed": false,
+    "outcome": "REJECTED",
+    "error": "Reached end of buffer unexpectedly"
+  },
+  {
+    "id": "ts_bs58_decode_64b_check",
+    "package": "bs58 6.0.0",
+    "target": "bs58.decode(signatures[0]) 64-byte length assertion",
+    "passed": false,
+    "outcome": "REJECTED",
+    "error": "Decoded byte length 3734 != 64 (overflow by 3670 bytes)"
+  }
+]

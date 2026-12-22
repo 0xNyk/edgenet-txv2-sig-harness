@@ -1,0 +1,42 @@
+[
+  {
+    "id": "rust_solana_signature_from_str_long",
+    "crate_name": "solana-signature 3.6.0",
+    "target": "signatures[0] (5,099 chars, 3,734 B)",
+    "passed": false,
+    "outcome": "REJECTED",
+    "error": "WrongSize (string decoded to wrong size for signature)"
+  },
+  {
+    "id": "rust_solana_signature_from_str_short_control",
+    "crate_name": "solana-signature 3.6.0",
+    "target": "transactionDetails:signatures txid (87 chars, 64 B)",
+    "passed": true,
+    "outcome": "Parsed 64-byte Signature (len=64)",
+    "error": null
+  },
+  {
+    "id": "rust_bs58_fixed_64_long",
+    "crate_name": "bs58 0.5.1",
+    "target": "bs58::decode(signatures[0]).onto(&mut [0u8; 64])",
+    "passed": false,
+    "outcome": "REJECTED",
+    "error": "BufferTooSmall (buffer provided to decode base58 encoded string into was too small)"
+  },
+  {
+    "id": "rust_bs58_vec_measure_long",
+    "crate_name": "bs58 0.5.1",
+    "target": "bs58::decode(signatures[0]).into_vec()",
+    "passed": true,
+    "outcome": "Decoded 3734 bytes (58.34x larger than 64 B; first byte 0x01)",
+    "error": null
+  },
+  {
+    "id": "rust_bincode_versioned_tx_raw",
+    "crate_name": "solana-transaction 4.3.0 + bincode 1.3.3",
+    "target": "raw TxV2 wire bytes (4126 B, prefix 0x82, slot 2118255)",
+    "passed": false,
+    "outcome": "REJECTED",
+    "error": "io error: unexpected end of file"
+  }
+]
