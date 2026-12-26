@@ -1,4 +1,10 @@
 import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+// Resolve paths relative to this file so the harness runs from any checkout location.
+const harnessDir = path.dirname(fileURLToPath(import.meta.url));
+const repoRoot = path.resolve(harnessDir, "..");
 import bs58 from "bs58";
 import { VersionedTransaction } from "@solana/web3.js";
 import {
@@ -10,16 +16,16 @@ import {
 } from "@solana/kit";
 
 const receipt = JSON.parse(
-  fs.readFileSync("/workspace/edgenet-txv2-sig-harness/receipts/edgenet_sample.json", "utf8")
+  fs.readFileSync(path.join(repoRoot, "receipts/edgenet_sample.json"), "utf8")
 );
 const pkgKit = JSON.parse(
-  fs.readFileSync("/workspace/edgenet-txv2-sig-harness/ts-harness/node_modules/@solana/kit/package.json", "utf8")
+  fs.readFileSync(path.join(harnessDir, "node_modules/@solana/kit/package.json"), "utf8")
 );
 const pkgWeb3 = JSON.parse(
-  fs.readFileSync("/workspace/edgenet-txv2-sig-harness/ts-harness/node_modules/@solana/web3.js/package.json", "utf8")
+  fs.readFileSync(path.join(harnessDir, "node_modules/@solana/web3.js/package.json"), "utf8")
 );
 const pkgBs58 = JSON.parse(
-  fs.readFileSync("/workspace/edgenet-txv2-sig-harness/ts-harness/node_modules/bs58/package.json", "utf8")
+  fs.readFileSync(path.join(harnessDir, "node_modules/bs58/package.json"), "utf8")
 );
 
 const primary = receipt.primarySample;
@@ -105,5 +111,5 @@ runTest("ts_bs58_decode_64b_check", "bs58 " + pkgBs58.version, "bs58.decode(sign
   return "64 bytes";
 });
 
-fs.writeFileSync("/workspace/edgenet-txv2-sig-harness/ts-harness/ts_results.json", JSON.stringify(results, null, 2));
+fs.writeFileSync(path.join(harnessDir, "ts_results.json"), JSON.stringify(results, null, 2));
 console.log(JSON.stringify(results, null, 2));

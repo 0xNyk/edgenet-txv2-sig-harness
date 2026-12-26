@@ -17,7 +17,9 @@ struct TestResult {
 }
 
 fn main() {
-    let raw = fs::read_to_string("/workspace/edgenet-txv2-sig-harness/receipts/edgenet_sample.json")
+    // Paths are resolved relative to this crate so the harness runs from any checkout location.
+    let manifest_dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    let raw = fs::read_to_string(manifest_dir.join("../receipts/edgenet_sample.json"))
         .expect("read receipts/edgenet_sample.json");
     let v: Value = serde_json::from_str(&raw).expect("parse json");
 
@@ -148,7 +150,7 @@ fn main() {
     }
 
     let out = serde_json::to_string_pretty(&results).unwrap();
-    fs::write("/workspace/edgenet-txv2-sig-harness/rust-harness/rust_results.json", &out)
+    fs::write(manifest_dir.join("rust_results.json"), &out)
         .expect("write rust_results.json");
     println!("{}", out);
 }
