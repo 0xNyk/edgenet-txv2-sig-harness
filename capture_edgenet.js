@@ -1,4 +1,5 @@
 const fs = require("fs");
+const path = require("path");
 
 const RPC = "https://edgenet.solana.com";
 
@@ -191,7 +192,7 @@ async function main() {
     rpcBehaviorTests: rpcTests,
   };
 
-  fs.writeFileSync("/workspace/edgenet-txv2-sig-harness/receipts/edgenet_sample.json", JSON.stringify(receipt, null, 2));
+  fs.writeFileSync(path.join(__dirname, "receipts/edgenet_sample.json"), JSON.stringify(receipt, null, 2));
   console.log("Saved receipts/edgenet_sample.json");
 }
 
